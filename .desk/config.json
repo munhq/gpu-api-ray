@@ -29,13 +29,13 @@
     {
       "repo": "munhq/desk",
       "path": ".desk/workflows/buck-base",
-      "at": 1312,
+      "at": 1319,
       "subpath": "workflows/buck-base"
     },
     {
       "repo": "munhq/desk",
       "path": ".desk/workflows/buck-node",
-      "at": 1312,
+      "at": 1319,
       "subpath": "workflows/buck-node"
     }
   ]
